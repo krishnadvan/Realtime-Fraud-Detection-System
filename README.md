@@ -16,9 +16,7 @@ A production-oriented machine learning platform for real-time fraud detection us
 
 # 📖 Overview
 
-The **Real-Time Fraud Detection System** is an end-to-end machine learning platform designed to detect fraudulent financial transactions in real time. The system streams transaction data through Apache Kafka, performs fraud prediction using an XGBoost model, stores prediction results in PostgreSQL, and provides live monitoring through a React dashboard.
-
-To improve model transparency, SHAP (SHapley Additive Explanations) is integrated to generate feature-level explanations for every prediction.
+The **Real-Time Fraud Detection System** is an end-to-end machine learning platform designed to detect fraudulent financial transactions in real time. The system streams transaction data through Apache Kafka, performs fraud prediction using an XGBoost model, stores prediction results in PostgreSQL, and provides live monitoring through a React dashboard.To improve model transparency, SHAP (SHapley Additive Explanations) is integrated to generate feature-level explanations for every prediction.
 
 ---
 
