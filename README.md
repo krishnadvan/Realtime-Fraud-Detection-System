@@ -74,6 +74,19 @@ The **Real-Time Fraud Detection System** is an end-to-end machine learning platf
 
 ---
 
+# 🎯 Design Highlights
+
+The platform was designed with a modular and production-oriented architecture to support scalable real-time fraud detection workflows.
+
+- Event-driven architecture using Apache Kafka for transaction streaming.
+- RESTful APIs built with FastAPI for low-latency inference.
+- PostgreSQL used for persistent storage of fraud predictions and analytics.
+- XGBoost model integrated for high-performance fraud classification.
+- SHAP Explainability provides transparent model predictions.
+- MLflow enables experiment tracking and model management.
+- Docker-based deployment for consistent development and execution environments.
+- Environment-based configuration using `.env` files for secure and portable deployments.
+
 # 🛠️ Tech Stack
 
 ## Backend
